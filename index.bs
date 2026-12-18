@@ -189,7 +189,7 @@ customElements.define("one-time-code",
          transport: ["sms"]
         }
       });
-      this.value = otp;
+      this.value = code;
       this.form.submit();
     }
   }, {
