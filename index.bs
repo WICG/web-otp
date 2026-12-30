@@ -318,7 +318,7 @@ When this method is invoked, the user agent MUST execute the following algorithm
 1. Let |callerOrigin| be {{OTPCredential/[[DiscoverFromExternalSource]](origin, options, sameOriginWithAncestors)/origin}}.
     If |callerOrigin| is an [=opaque origin=], throw a {{DOMException}} whose name is "{{NotAllowedError}}", and terminate this algorithm.
 1. Let |effectiveDomain| be the |callerOrigin|'s [=effective domain=].
-    If [=effective domain=] is not a [=valid domain=], then throw a
+    If |effectiveDomain| is not a [=valid domain=], then throw a
     {{DOMException}} whose name is "{{SecurityError}}" and terminate this algorithm.
 
         Note: An [=effective domain=] may resolve to a [=host=], which can be represented in various manners,
