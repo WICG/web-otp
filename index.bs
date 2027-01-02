@@ -75,7 +75,7 @@ be used as proof of ownership. The one-time-password is manually
 handed back by the user (typically by copying/pasting) to the web app
 which is onerous and erroneous.
 
-This a proposal for a client side javascript API that enables web
+This is a proposal for a client-side JavaScript API that enables web
 sites to request OTPs and a set of transport-specific conventions (we
 start with SMS while leaving the door open to others) that can be used
 in coordination with browsers.
@@ -107,9 +107,9 @@ let {code, type} = await navigator.credentials.get({
 
 Once the client side API is called, the website's server can send
 OTPs to the client via the requested transport mechanisms. For each
-of these transport mechanism, a server side convention is set in
+of these transport mechanisms, a server side convention is set in
 place to guarantee that the OTP is delivered safely and
-programatically.
+programmatically.
 
 For SMS, for example, servers should send [=origin-bound one-time code messages=] to clients. [[sms-one-time-codes]]
 
@@ -482,7 +482,7 @@ it gets routed appropriately.
 There isn't any built-in cryptographic guarantee that the OTP that is
 being handed back by this API hasn't been tampered with. For example,
 an attacker could send an [=origin-bound one-time code message=] to the
-user's phone with an arbitrary origin which the agent happilly passes
+user's phone with an arbitrary origin which the agent happily passes
 back to the requesting call.
 
 <div class=example>
@@ -516,12 +516,12 @@ From a privacy perspective, the most notable consideration is for a user agent
 to enforce the consensual exchange of information between the user and the
 website.
 
-Specifically, this API allows the programatic verification of personally
+Specifically, this API allows the programmatic verification of personally
 identifiable attributes of the user, for example email addresses and phone
 numbers.
 
 The attack vector that is most frequently raised is a targeted attack:
-websites trying to find a **very** specific user accross all of its user
+websites trying to find a **very** specific user across all of its user
 base. In this attack, if left unattended, a website can use this API to
 try to find a **specific** user that owns a **specific** phone number by
 sending all / some (depending on the confidence level) of its users an
